@@ -14,6 +14,7 @@ function Register(){
         e.preventDefault();
         try{
             await api.post("/auth/register", {name, email, password});
+            navigate("/");
         }
         catch(error){
             alert(error.response?.data?.message || "Registration failed");

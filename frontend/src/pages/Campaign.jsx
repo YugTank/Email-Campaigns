@@ -75,10 +75,12 @@ function Campaigns() {
                     placeholder="Campaign Name"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
+                    required
                 /></label>
                 <label className="field">Template<select
                     value={template}
                     onChange={(e) => setTemplate(e.target.value)}
+                    required
                 >
 
                     <option value="">Select Template</option>
